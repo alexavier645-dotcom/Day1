@@ -173,7 +173,7 @@ def vehicle_action(my_vehicle):
     else:
         print('Action not recognized.')
 
-# The Following section was added by AI//////////
+# The Following section was added by AI///////////////
 if __name__ == '__main__':
     # Create a vehicle first, then perform an action on it.
     selected = vehicle_choice()
